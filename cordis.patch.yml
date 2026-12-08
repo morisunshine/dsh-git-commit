@@ -1,0 +1,4 @@
+- insert:
+    - id: local-git-commit
+      name: '@local/dsh-git-commit'
+      config: {}

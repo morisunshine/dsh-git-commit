@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git commit draft",
+    "description": "Generate an editable commit message from staged and unstaged changes. Review the affected files and confirm to create a local commit. Pull and push against the current branch’s upstream from the same panel."
+  }
+}
